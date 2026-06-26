@@ -1,0 +1,2 @@
+Project Lighthouse: an LLM visibility platform.
+Thesis: AI visibility is engineered, not earned.
